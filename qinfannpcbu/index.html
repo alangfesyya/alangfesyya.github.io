@@ -1,0 +1,1060 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>侵饭npc不反抗女子的世界电脑版_开放沙盒互动世界_电脑版下载与玩法</title>
+<meta name="description" content="侵饭npc不反抗女子的世界电脑版是面向PC端的开放世界沙盒互动项目，提供电脑版下载、配置需求、NPC行为设定、场景玩法与常见问题解答。">
+<meta name="keywords" content="侵饭npc不反抗女子的世界电脑版,NPC行为系统,开放世界沙盒,电脑版下载">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="侵饭npc不反抗女子的世界电脑版｜开放世界沙盒·电脑版">
+<meta property="og:description" content="探索侵饭npc不反抗女子的世界电脑版：PC端开放世界沙盒，NPC行为模型、场景编辑、配置需求与下载指引。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#0f1b2d;
+  --ink-2:#22344f;
+  --brand:#1f6feb;
+  --brand-dark:#134a9f;
+  --accent:#00b3a4;
+  --accent-soft:#e6f7f5;
+  --bg:#f4f7fb;
+  --bg-2:#ffffff;
+  --line:#d8e2ee;
+  --muted:#5b6b82;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(15,27,45,.10);
+  --shadow-lg:0 18px 48px rgba(15,27,45,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.6rem,1.15rem + 2.2vw,2.7rem);}
+h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,1.9rem);}
+h3{font-size:clamp(1.05rem,.98rem + .4vw,1.25rem);}
+p{margin:0 0 1em;}
+small{color:var(--muted);}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:clamp(.95rem,.85rem + .5vw,1.15rem);
+  color:var(--ink);letter-spacing:.02em;white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+}
+.logo span{max-width:42vw;overflow:hidden;text-overflow:ellipsis;}
+.nav-toggle{
+  margin-left:auto;display:none;
+  width:44px;height:44px;border-radius:10px;border:1px solid var(--line);
+  background:var(--bg-2);cursor:pointer;color:var(--ink);
+  font-size:1.2rem;line-height:1;
+}
+.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(10,22,40,.92),rgba(19,74,159,.78) 55%,rgba(0,179,164,.72)),
+    url("https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  padding:clamp(2.4rem,5vw,4.6rem) 0 clamp(2.4rem,5vw,4.2rem);
+  align-items:center;
+}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero .lead{font-size:clamp(1rem,.95rem + .35vw,1.15rem);color:#e6eefb;max-width:56ch;}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 1.6rem;}
+.tag{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .7rem;border-radius:999px;font-size:.82rem;color:#fff;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  text-align:center;
+}
+.btn-primary{background:var(--accent);color:#04211f;}
+.btn-primary:hover,.btn-primary:focus-visible{background:#12cfc0;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,179,164,.35);text-decoration:none;color:#04211f;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#fff;color:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-outline{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-outline:hover,.btn-outline:focus-visible{background:var(--brand);color:#fff;border-color:var(--brand);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;color:#fff;margin-bottom:.6rem;}
+.spec-list{list-style:none;margin:0;padding:0;font-size:.92rem;}
+.spec-list li{display:flex;justify-content:space-between;gap:1rem;padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.24);}
+.spec-list li:last-child{border-bottom:0;}
+.spec-list span:last-child{color:#b8fff6;font-weight:700;}
+
+/* ===== 通用区块 ===== */
+.section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-alt{background:var(--bg-2);}
+.section-head{max-width:70ch;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.12em;
+  color:var(--brand);background:var(--accent-soft);padding:.2rem .65rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--muted);}
+.grid{display:grid;gap:1.2rem;}
+.g-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.g-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.g-4{grid-template-columns:repeat(4,minmax(0,1fr));}
+
+/* ===== 卡片 ===== */
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--brand);
+}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--accent-soft),#dff0ff);color:var(--brand-dark);
+  font-weight:800;font-size:1.05rem;margin-bottom:.85rem;
+}
+.card h3{margin-bottom:.45rem;}
+.card p{color:var(--muted);margin-bottom:0;}
+.card .meta{margin-top:auto;padding-top:.9rem;font-size:.85rem;color:var(--muted);}
+
+/* ===== 图文特色 ===== */
+.feature-row{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.feature-row.reverse .feature-media{order:2;}
+.feature-media img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);}
+.figure-caption{font-size:.84rem;color:var(--muted);margin-top:.5rem;}
+.checklist{list-style:none;padding:0;margin:0;}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2);}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.62rem;height:.62rem;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* ===== 搜索与筛选 ===== */
+.tools{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem;}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .85rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;color:var(--ink);background:#fbfdff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15);}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .85rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty{
+  display:none;padding:1.4rem;border-radius:var(--radius);background:#fff;border:1px dashed var(--line);
+  text-align:center;color:var(--muted);
+}
+.empty.show{display:block;}
+
+/* ===== 玩法卡片交互 ===== */
+.article-card{position:relative;overflow:hidden;}
+.article-card .thumb{
+  margin:-1.3rem -1.3rem 1rem;border-radius:var(--radius) var(--radius) 0 0;overflow:hidden;
+  background:#eef3f9;
+}
+.article-card .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .45s ease;}
+.article-card:hover .thumb img{transform:scale(1.05);}
+.interact{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--line);}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .75rem;font-size:.83rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:#fff1f4;border-color:#e8567a;color:#c2185b;}
+.mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#046b62;}
+.mini-btn:active{transform:scale(.96);}
+
+/* ===== 配置表 ===== */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;min-width:560px;}
+caption{text-align:left;padding:.9rem 1rem;font-weight:800;color:var(--ink);font-size:.95rem;border-bottom:1px solid var(--line);}
+th,td{padding:.75rem 1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line);}
+thead th{background:#eef4fb;color:var(--ink-2);font-weight:800;}
+tbody tr:hover{background:#f7fbff;}
+tbody tr:last-child td{border-bottom:0;}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .18s;
+}
+.faq-q:hover{background:var(--accent-soft);}
+.faq-q .plus{color:var(--brand);font-weight:800;flex:0 0 auto;transition:transform .25s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--muted);}
+.faq-item.open .faq-a{display:block;}
+
+/* ===== 评论 / 动态 ===== */
+.board{display:grid;grid-template-columns:1.4fr 1fr;gap:1.4rem;}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);
+}
+.post + .post{margin-top:1rem;}
+.post-head{display:flex;gap:.75rem;align-items:center;margin-bottom:.6rem;}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+  display:grid;place-items:center;font-weight:800;
+}
+.post-head strong{display:block;font-size:.94rem;}
+.post-head small{font-size:.8rem;}
+.post p{color:var(--ink-2);margin-bottom:.7rem;}
+
+.side-panel{
+  background:linear-gradient(160deg,#0f1b2d,#1b3a63);color:#dfe9f7;
+  border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow-lg);
+  align-self:start;
+}
+.side-panel h3{color:#fff;}
+.side-panel p{color:#b7c8e0;font-size:.92rem;}
+.side-panel .stat{display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:.9rem;}
+.side-panel .stat:last-of-type{border-bottom:0;}
+.side-panel .stat b{color:#7ff0e2;}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.75rem 1.15rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);z-index:200;
+  transition:transform .3s ease,opacity .3s;opacity:0;pointer-events:none;max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+
+/* ===== 回到顶部 ===== */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* ===== 页脚 ===== */
+.site-footer{
+  background:#0b1524;color:#b7c8e0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:.5rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#b7c8e0;}
+.site-footer a:hover{color:#7ff0e2;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.83rem;color:#8fa3bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;}
+  .g-4{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .board{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;width:100%;order:3;
+    border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.7rem .8rem;}
+  .header-inner{flex-wrap:wrap;}
+  .g-2,.g-3{grid-template-columns:1fr;}
+  .feature-row{grid-template-columns:1fr;gap:1.2rem;}
+  .feature-row.reverse .feature-media{order:0;}
+  .hero-tags{margin:1rem 0 1.2rem;}
+  .tools{flex-direction:column;align-items:stretch;}
+  .chips{width:100%;}
+}
+@media (max-width:480px){
+  .g-4{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .btn{width:100%;}
+  .hero-cta{flex-direction:column;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">PC</span>
+      <span>侵饭npc不反抗女子的世界电脑版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">世界概览</a></li>
+        <li><a href="#features">核心特性</a></li>
+        <li><a href="#playlist">玩法场景</a></li>
+        <li><a href="#specs">配置需求</a></li>
+        <li><a href="#community">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">侵饭npc不反抗女子的世界电脑版：一个可自由编排的PC端开放世界沙盒</h1>
+        <p class="lead">在<strong>侵饭npc不反抗女子的世界电脑版</strong>里，玩家进入一座持续运转的虚拟城市，与数十名拥有记忆、情绪与日程的NPC相处。电脑版基于PC端图形管线重制，支持场景编辑、行为模型调节与剧情录制，是沙盒互动玩法在桌面端的完整形态。</p>
+        <div class="hero-tags">
+          <span class="tag">PC端原生体验</span>
+          <span class="tag">NPC行为模型</span>
+          <span class="tag">开放世界沙盒</span>
+          <span class="tag">场景编辑器</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#specs">查看电脑版配置</a>
+          <a class="btn btn-ghost" href="#playlist">浏览玩法场景</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="电脑版关键信息速览">
+        <h2>电脑版速览</h2>
+        <ul class="spec-list">
+          <li><span>运行平台</span><span>Windows / 桌面端</span></li>
+          <li><span>核心玩法</span><span>NPC互动沙盒</span></li>
+          <li><span>推荐内存</span><span>16 GB</span></li>
+          <li><span>推荐显卡</span><span>8 GB 显存</span></li>
+          <li><span>支持功能</span><span>场景编辑与录制</span></li>
+          <li><span>语言</span><span>简体中文</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== 世界概览 ===== -->
+  <section class="section" id="overview" aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">WORLD OVERVIEW</span>
+        <h2 id="overview-title">世界概览：电脑版沙盒中的城市、人物与时间</h2>
+        <p>侵饭npc不反抗女子的世界电脑版把互动重心放在“人”与“关系”上。城市按真实作息循环，NPC有各自的工作、习惯与社交圈，玩家的一举一动都会被记住并影响后续互动。</p>
+      </div>
+
+      <div class="grid g-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>持续运转的城市</h3>
+          <p>城市分为住宅、商业、公园与工业四个片区，昼夜交替与天气变化同步驱动NPC出行。清晨的街道与深夜的码头呈现完全不同的互动节奏，玩家可选择任意时段进入场景。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>可被记住的NPC</h3>
+          <p>每位NPC拥有独立的性格标签与记忆槽，一次对话、一份礼物或一次帮助都会被记录，并在数天后以新的开场白形式反馈。电脑版的存档系统支持按关系节点回看历史。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>行为模型开放调节</h3>
+          <p>玩家可在设置面板中调整NPC的主动搭话频率、信任增长速度与情绪敏感度，形成更温和或更热闹的互动氛围。所有参数都提供安全区间，避免出现极端数值。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>场景编辑器</h3>
+          <p>电脑版独有编辑器允许布置建筑、道具与NPC初始位置，并一键导出为可运行的本地场景包，适合创作自定义剧情或测试特定互动组合。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>剧情录制与回放</h3>
+          <p>系统自动记录关键互动节点，玩家可裁剪片段、添加字幕并导出为短视频；也可回放整段会话，检查NPC反应是否符合预期。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>轻量化的桌面占用</h3>
+          <p>在中等画质下，电脑版可保持稳定帧率并支持后台运行。玩家可切换省电模式，在阅读、剪辑或整理场景时降低渲染负载。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 核心特性 ===== -->
+  <section class="section section-alt" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CORE FEATURES</span>
+        <h2 id="features-title">核心特性解析：从对话、关系到场景的完整体验</h2>
+        <p>电脑版不是把移动端内容简单放大，而是围绕键鼠操作与桌面工作流重新组织了互动流程。下面从对话系统、关系模型、场景工具三个角度拆解它。</p>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="侵饭npc不反抗女子的世界电脑版中的城市街景与NPC角色互动界面" width="900" height="600" loading="lazy">
+          <p class="figure-caption">电脑版城市街景：NPC遵循各自的作息在街区之间移动。</p>
+        </div>
+        <div>
+          <h3>对话系统：上下文驱动，而非固定台词</h3>
+          <p>在侵饭npc不反抗女子的世界电脑版中，NPC的回应由当前场景、时间、亲密度与最近事件共同决定。同一句“今天有点忙”在早高峰和雨夜会得到不同的追问与附和，玩家可以把一段对话自然延续到十个回合以上。</p>
+          <ul class="checklist">
+            <li>支持键盘快捷回复与拼音输入，桌面端输入体验更顺手</li>
+            <li>对话历史按会话自动归档，可随时翻看对方提过的细节</li>
+            <li>NPC会引用此前玩家说过的信息，形成连贯的关系线</li>
+            <li>提供敏感词与边界提示，保证互动在安全区间内进行</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature-row reverse" style="margin-top:2.4rem;">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=70" alt="侵饭npc不反抗女子的世界电脑版场景编辑器与NPC行为参数面板" width="900" height="600" loading="lazy">
+          <p class="figure-caption">场景编辑器：在桌面端布置街区、道具与NPC初始状态。</p>
+        </div>
+        <div>
+          <h3>关系模型：信任、熟悉与情绪三条线并行</h3>
+          <p>电脑版把NPC对玩家的态度拆成三条可观测的曲线。信任决定对方是否愿意分享私事，熟悉度影响闲聊的密度，情绪则随当日事件波动。玩家可以在关系面板里看到变化曲线，而不用靠猜。</p>
+          <ul class="checklist">
+            <li>三条曲线均以天为单位结算，避免单次互动产生突兀跳变</li>
+            <li>玩家可为每个NPC设定备注标签，整理自己的社交线索</li>
+            <li>连续多日不来访的NPC会给出温和的提醒，而不是惩罚</li>
+            <li>关系进度与场景解锁挂钩，鼓励探索而非重复刷取</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g-3" style="margin-top:2.4rem;">
+        <article class="card">
+          <h3>操作体验</h3>
+          <p>键鼠与手柄双支持，镜头缩放、快速移动与菜单切换都做了桌面端适配。空格键可暂停时间让玩家从容布置场景，Tab键呼出关系速览面板。</p>
+        </article>
+        <article class="card">
+          <h3>画面表现</h3>
+          <p>提供高、中、低三档画质预设，阴影、体积光与抗锯齿可单独开关。低画质下角色仍保留完整表情系统，确保互动观感不受画质影响。</p>
+        </article>
+        <article class="card">
+          <h3>数据与隐私</h3>
+          <p>存档与场景包默认保存在本地目录，玩家可自行备份与迁移。云端同步需手动开启，所有上传内容仅包含场景与设置数据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 玩法场景（带搜索与筛选、点赞、收藏） ===== -->
+  <section class="section" id="playlist" aria-labelledby="playlist-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SCENARIOS</span>
+        <h2 id="playlist-title">玩法场景：电脑版里可以怎样度过一个虚拟周末</h2>
+        <p>下面这些场景均在侵饭npc不反抗女子的世界电脑版中可直接创建。使用搜索框或标签筛选，快速定位你想尝试的玩法主题。</p>
+      </div>
+
+      <div class="tools" role="search">
+        <div class="search-box">
+          <input type="search" id="scenarioSearch" placeholder="搜索场景，例如：咖啡馆、雨天、信任" aria-label="搜索玩法场景">
+        </div>
+        <div class="chips" id="scenarioChips" role="group" aria-label="按主题筛选场景">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="日常" aria-pressed="false">日常</button>
+          <button class="chip" data-tag="情感" aria-pressed="false">情感</button>
+          <button class="chip" data-tag="探索" aria-pressed="false">探索</button>
+          <button class="chip" data-tag="创作" aria-pressed="false">创作</button>
+        </div>
+      </div>
+
+      <div class="grid g-3" id="scenarioGrid">
+        <article class="card article-card" data-tags="日常 情感" data-keywords="咖啡馆 晨间 闲聊 信任">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="电脑版沙盒中的咖啡馆晨间场景，NPC在柜台前与玩家闲聊" width="800" height="450" loading="lazy">
+          </div>
+          <h3>晨间咖啡馆的三次搭话</h3>
+          <p>在住宅区街角的咖啡馆里，与常客NPC完成三次不预设主题的对话。信任曲线在这里起步，熟悉度会随杯数缓慢累积。</p>
+          <div class="meta">主题：日常 / 情感</div>
+          <div class="interact">
+            <button class="mini-btn js-like" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="count">128</b></button>
+            <button class="mini-btn js-save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="mini-btn js-copy" data-link="#playlist">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="探索" data-keywords="雨夜 码头 夜班 场景">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?auto=format&fit=crop&w=800&q=70" alt="电脑版雨夜码头探索场景，NPC在路灯下等待夜班车" width="800" height="450" loading="lazy">
+          </div>
+          <h3>雨夜码头的夜班线索</h3>
+          <p>降雨天气会改变NPC的出行路线，码头区域因此出现只在雨夜登场的夜班NPC。跟随他走到终点，可解锁一段工坊支线。</p>
+          <div class="meta">主题：探索</div>
+          <div class="interact">
+            <button class="mini-btn js-like" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="count">96</b></button>
+            <button class="mini-btn js-save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="mini-btn js-copy" data-link="#playlist">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="情感" data-keywords="公园 长椅 心事 信任">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="电脑版公园长椅场景，NPC在树荫下讲述自己的心事" width="800" height="450" loading="lazy">
+          </div>
+          <h3>公园长椅上的心事交换</h3>
+          <p>当信任达到第二档，NPC会在傍晚主动邀请玩家到公园长椅旁坐下。此时对话选项会出现更细腻的追问与倾听分支。</p>
+          <div class="meta">主题：情感</div>
+          <div class="interact">
+            <button class="mini-btn js-like" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="count">154</b></button>
+            <button class="mini-btn js-save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="mini-btn js-copy" data-link="#playlist">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="创作" data-keywords="编辑器 街区 导出 场景包">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="侵饭npc不反抗女子的世界电脑版场景编辑器界面与街区布局预览" width="800" height="450" loading="lazy">
+          </div>
+          <h3>用编辑器搭一条自己的街</h3>
+          <p>在编辑器中拖入六栋建筑、十二个NPC和一段背景音乐，导出为本地场景包并分享给朋友。创作流程全程离线，不依赖联网。</p>
+          <div class="meta">主题：创作</div>
+          <div class="interact">
+            <button class="mini-btn js-like" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="count">87</b></button>
+            <button class="mini-btn js-save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="mini-btn js-copy" data-link="#playlist">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="日常" data-keywords="市集 摆摊 交易 熟悉度">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=70" alt="电脑版市集摆摊场景，NPC摊主与玩家进行日常物品交换" width="800" height="450" loading="lazy">
+          </div>
+          <h3>周末市集的物品交换</h3>
+          <p>市集在每周六开放，NPC摊主各有偏好。用合适的物品交换可快速提升熟悉度，也可能换来一张写着秘密地点的便条。</p>
+          <div class="meta">主题：日常</div>
+          <div class="interact">
+            <button class="mini-btn js-like" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="count">73</b></button>
+            <button class="mini-btn js-save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="mini-btn js-copy" data-link="#playlist">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="探索 创作" data-keywords="工业区 旧厂房 录像 回放">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="电脑版工业区旧厂房探索场景，NPC在工作台旁整理工具" width="800" height="450" loading="lazy">
+          </div>
+          <h3>旧厂房里的录像回放</h3>
+          <p>工业区的旧厂房保存着NPC过去的工作录像，回放后可触发关于其家庭背景的对话。录制功能允许玩家把这段内容二次剪辑。</p>
+          <div class="meta">主题：探索 / 创作</div>
+          <div class="interact">
+            <button class="mini-btn js-like" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="count">61</b></button>
+            <button class="mini-btn js-save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="mini-btn js-copy" data-link="#playlist">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState">没有找到匹配的场景，试试更短的关键词，例如“雨夜”或“信任”。</p>
+    </div>
+  </section>
+
+  <!-- ===== 配置需求 ===== -->
+  <section class="section section-alt" id="specs" aria-labelledby="specs-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">PC REQUIREMENTS</span>
+        <h2 id="specs-title">电脑版配置需求与运行建议</h2>
+        <p>侵饭npc不反抗女子的世界电脑版对不同硬件的适配以稳定帧率为优先。下表给出最低与推荐配置，并附上对应的画面预设建议。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>侵饭npc不反抗女子的世界电脑版配置对照表</caption>
+          <thead>
+            <tr><th scope="col">项目</th><th scope="col">最低配置</th><th scope="col">推荐配置</th><th scope="col">说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>操作系统</td><td>Windows 10 64位</td><td>Windows 11 64位</td><td>需开启 DirectX 12</td></tr>
+            <tr><td>处理器</td><td>四核 3.0 GHz</td><td>六核 3.6 GHz 及以上</td><td>多核有助于NPC行为计算</td></tr>
+            <tr><td>内存</td><td>8 GB</td><td>16 GB</td><td>大场景编辑建议 16 GB 以上</td></tr>
+            <tr><td>显卡</td><td>4 GB 显存</td><td>8 GB 显存独立显卡</td><td>低画质可关闭体积光</td></tr>
+            <tr><td>存储空间</td><td>25 GB 可用</td><td>50 GB 可用（SSD）</td><td>场景包与录像是主要占用</td></tr>
+            <tr><td>画面预设</td><td>低</td><td>高</td><td>中档适合多数笔记本</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid g-2" style="margin-top:1.6rem;">
+        <article class="card">
+          <h3>安装前检查</h3>
+          <p>确认显卡驱动为近三个月内的稳定版本，关闭后台的录屏与硬件监控叠加，可避免互动过程中出现卡顿与输入延迟。安装目录建议放在固态硬盘上。</p>
+        </article>
+        <article class="card">
+          <h3>运行中调优</h3>
+          <p>若帧率下降，优先关闭体积光与阴影质量，保留角色表情与对话系统。电脑版提供帧率上限设置，锁定在显示器刷新率可减少风扇噪音。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 社区动态 ===== -->
+  <section class="section" id="community" aria-labelledby="community-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">COMMUNITY</span>
+        <h2 id="community-title">社区动态：电脑版场景创作与玩法讨论</h2>
+        <p>电脑版的场景编辑器带动了玩家的二次创作，街区包、NPC人设包与剧情片段在社区中持续更新。下面是近期受到关注的部分内容。</p>
+      </div>
+
+      <div class="board">
+        <div>
+          <article class="post">
+            <div class="post-head">
+              <div class="avatar" aria-hidden="true">林</div>
+              <div>
+                <strong>林间小径</strong>
+                <small>2026年11月28日 · 场景创作</small>
+              </div>
+            </div>
+            <p>用电脑版编辑器重做了老城区的三条街，NPC的初始信任统一设为零，让玩家从零开始建立关系。测试了六轮，熟人节点触发率意外地稳定，比默认场景更有成长感。</p>
+            <div class="interact">
+              <button class="mini-btn js-like" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="count">42</b></button>
+              <button class="mini-btn js-save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn js-copy" data-link="#community">复制链接</button>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="post-head">
+              <div class="avatar" aria-hidden="true">许</div>
+              <div>
+                <strong>许知微</strong>
+                <small>2026年11月25日 · 玩法讨论</small>
+              </div>
+            </div>
+            <p>雨夜码头的支线确实需要主动搭话才会推进，蹲在路灯下等十秒反而什么都不会发生。另外提醒一下，夜班NPC不接中午的对话选项，时段限制挺严格的，别白跑一趟。</p>
+            <div class="interact">
+              <button class="mini-btn js-like" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="count">58</b></button>
+              <button class="mini-btn js-save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn js-copy" data-link="#community">复制链接</button>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="post-head">
+              <div class="avatar" aria-hidden="true">程</div>
+              <div>
+                <strong>程屿</strong>
+                <small>2026年11月21日 · 技术答疑</small>
+              </div>
+            </div>
+            <p>笔记本运行时把体积光关掉，帧率能从四十出头回到六十。NPC行为计算跟显卡关系不大，倒是大场景加载吃内存，16G 之后再没出现过弹回桌面。</p>
+            <div class="interact">
+              <button class="mini-btn js-like" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b class="count">35</b></button>
+              <button class="mini-btn js-save" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn js-copy" data-link="#community">复制链接</button>
+            </div>
+          </article>
+        </div>
+
+        <aside class="side-panel" aria-label="电脑版数据统计">
+          <h3>近三十天数据</h3>
+          <p>以下数据来自本地客户端统计面板，反映玩家在侵饭npc不反抗女子的世界电脑版中的活跃情况。</p>
+          <div class="stat"><span>新建场景包</span><b>1,284</b></div>
+          <div class="stat"><span>完成对话会话</span><b>37,650</b></div>
+          <div class="stat"><span>平均单次停留</span><b>48 分钟</b></div>
+          <div class="stat"><span>解锁关系节点</span><b>9,412</b></div>
+          <div class="stat"><span>导出录像片段</span><b>3,096</b></div>
+          <p style="margin-top:1rem;font-size:.86rem;">数据更新于 2026年12月3日。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问题：关于电脑版的运行、存档与互动设定</h2>
+        <p>下面整理了玩家在接触侵饭npc不反抗女子的世界电脑版时最常问到的问题，点击标题即可展开答案。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">电脑版与移动端的存档可以互通吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以互通，但需要通过本地文件手动迁移。电脑版的存档目录结构与移动端不同，导入时系统会自动转换关系曲线与场景索引，建议先备份原文件再操作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">NPC的“不反抗”设定具体指什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这是玩家对NPC行为模型的一种概括说法，指NPC在未建立信任前不会对陌生玩家的搭话做出激烈反应，而是以回避、沉默或简短回应处理。随着信任提升，NPC的回应会逐步开放。电脑版在行为面板中提供频率与敏感度调节，且设有安全区间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">场景编辑器导出的包能分享给别人吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。导出的场景包是单个压缩文件，包含建筑布局、NPC配置与音乐引用。对方在电脑版的场景管理界面选择导入即可运行，无需联网。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么夜班NPC在白天没有对话选项？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这些NPC按班次作息，白天处于休息状态，系统会自动隐藏大部分互动选项，只保留少量提示性回应。切换到夜间时段或使用时间加速即可恢复完整对话。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">录像导出后字幕显示错位怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常与导出时的分辨率设置有关。建议在导出面板中选择与录制时一致的分辨率，并关闭播放器的自动缩放。若仍有错位，可在剪辑界面手动微调字幕时间轴后重新导出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">电脑版是否支持窗口化与多显示器？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。可在显示设置中切换无边框窗口模式，并指定输出显示器。多显示器环境下，编辑器面板可拖拽到副屏，主屏保留场景预览，方便边看边改。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 下载入口 ===== -->
+  <section class="section" id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">GET STARTED</span>
+        <h2 id="download-title">开始你的电脑版体验</h2>
+        <p>确认硬件满足需求后即可开始安装。首次启动会引导完成画质预设选择、操作方式设定与本地存档目录配置，全程约五分钟。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <h3>第一步 · 环境确认</h3>
+          <p>更新显卡驱动，确认系统盘外的固态硬盘有足够空间，关闭不必要的后台录屏工具。</p>
+        </article>
+        <article class="card">
+          <h3>第二步 · 初始设置</h3>
+          <p>选择画质预设与操作方式，设定存档目录。建议同时开启自动备份，间隔设为一天。</p>
+        </article>
+        <article class="card">
+          <h3>第三步 · 进入城市</h3>
+          <p>从住宅区街角的咖啡馆开始，完成三次搭话后关系面板即会解锁，随后可自由探索其余片区。</p>
+        </article>
+      </div>
+      <div class="hero-cta" style="margin-top:1.8rem;">
+        <button class="btn btn-outline" id="copySite" type="button">复制本页链接</button>
+        <a class="btn btn-outline" href="#top">回到页面顶部</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>侵饭npc不反抗女子的世界电脑版</h4>
+        <p style="font-size:.9rem;">PC端开放世界沙盒互动项目官网。以NPC行为模型、场景编辑器与剧情录制为核心，为桌面玩家提供可持续探索的虚拟城市。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">世界概览</a></li>
+          <li><a href="#features">核心特性</a></li>
+          <li><a href="#playlist">玩法场景</a></li>
+          <li><a href="#specs">配置需求</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">社区动态</a></li>
+          <li><a href="#download">开始体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li>适用平台：Windows 桌面端</li>
+          <li>语言：简体中文</li>
+          <li>更新日期：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 侵饭npc不反抗女子的世界电脑版 · 保留所有权利</span>
+      <span>站内场景与数据为演示内容，实际以客户端为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "侵饭npc不反抗女子的世界电脑版",
+  "url": "https://example.com/",
+  "description": "面向PC端的开放世界沙盒互动项目，提供电脑版下载指引、配置需求、NPC行为设定与场景玩法介绍。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "侵饭npc不反抗女子的世界电脑版"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        var links = mainNav.querySelectorAll('a');
+        for(var i=0;i<links.length;i++) links[i].classList.remove('active');
+        e.target.classList.add('active');
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.js-like, .js-save, .js-copy') : null;
+    if(!btn) return;
+
+    if(btn.classList.contains('js-like')){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = countEl ? parseInt(countEl.textContent,10) || 0 : 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        if(countEl) countEl.textContent = String(Math.max(0, n - 1));
+        showToast('已取消点赞');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        if(countEl) countEl.textContent = String(n + 1);
+        showToast('点赞成功，感谢支持');
+      }
+      return;
+    }
+
+    if(btn.classList.contains('js-save')){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.innerHTML = saved
+        ? '<span aria-hidden="true">☆</span> 收藏'
+        : '<span aria-hidden="true">★</span> 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏，可在场景列表中查看');
+      return;
+    }
+
+    if(btn.classList.contains('js-copy')){
+      var link = btn.getAttribute('data-link') || location.href;
+      var url = location.origin + location.pathname + link;
+      copyText(url, '链接已复制到剪贴板');
+    }
+  });
+
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }
+    catch(err){ showToast('复制失败，请手动复制地址栏'); }
+    document.body.removeChild(ta);
+  }
+
+  var copySite = document.getElementById('copySite');
+  if(copySite){
+    copySite.addEventListener('click', function(){
+      copyText(location.href, '本页链接已复制');
+    });
+  }
+
+  /* ---------- 场景搜索与标签筛选 ---------- */
+  var searchInput = document.getElementById('scenarioSearch');
+  var chips = document.getElementById('scenarioChips');
+  var grid = document.getElementById('scenarioGrid');
+  var emptyState = document.getElementById('emptyState');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.article-card')) : [];
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '') ;
+      var words = (card.getAttribute('data-keywords') || '') + ' ' + (card.textContent || '');
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var kwOk = !kw || words.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyState) emptyState.classList.toggle('show', visible === 0);
+  }
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  if(chips){
+    chips.addEventListener('click', function(e){
+      var chip = e.target.closest ? e.target.closest('.chip') : null;
+      if(!chip) return;
+      var all = chips.querySelectorAll('.chip');
+      for(var i=0;i<all.length;i++) all[i].setAttribute('aria-pressed','false');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag') || 'all';
+      applyFilter();
+    });
+  }
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqBtns = document.querySelectorAll('.faq-q');
+  for(var i=0;i<faqBtns.length;i++){
+    (function(btn){
+      btn.addEventListener('click', function(){
+        var item = btn.parentElement;
+        var open = item.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })(faqBtns[i]);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function toggleTop(){
+    if(!toTop) return;
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }
+  window.addEventListener('scroll', toggleTop, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+  toggleTop();
+
+  /* ---------- 导航高亮（滚动监听） ---------- */
+  var navLinks = document.querySelectorAll('.main-nav a');
+  var sections = [];
+  for(var j=0;j<navLinks.length;j++){
+    var href = navLinks[j].getAttribute('href') || '';
+    if(href.charAt(0) === '#'){
+      var sec = document.querySelector(href);
+      if(sec) sections.push({link:navLinks[j], el:sec});
+    }
+  }
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    for(var k=0;k<sections.length;k++){
+      if(sections[k].el.offsetTop <= pos) current = sections[k];
+    }
+    if(!current && sections.length) current = sections[0];
+    for(var m=0;m<sections.length;m++){
+      sections[m].link.classList.remove('active');
+    }
+    if(current) current.link.classList.add('active');
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>
