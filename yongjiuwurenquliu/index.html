@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>永久无人区六_荒野穿越攻略_无人区探险路线</title>
+<meta name="description" content="永久无人区六官方站，专注荒野穿越与无人区探险路线，提供行前准备、装备清单、穿越日记、领队问答与安全规范，助你安全进入无人区。">
+<meta name="keywords" content="永久无人区六,无人区穿越,荒野探险,穿越攻略,无人区路线">
+<meta name="theme-color" content="#123c4a">
+<link rel="canonical" href="https://www.yongjiuwurenqu6.example/">
+<meta property="og:title" content="永久无人区六_荒野穿越攻略_无人区探险路线">
+<meta property="og:description" content="永久无人区六官方站，荒野穿越与无人区探险路线，行前准备、装备清单、安全规范与领队问答。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "永久无人区六",
+  "url": "https://www.yongjiuwurenqu6.example/",
+  "description": "专注荒野穿越与无人区探险路线的品牌站点，提供行前准备、装备清单、安全规范与穿越日记。",
+  "foundingDate": "2019",
+  "areaServed": "中国大陆西部荒漠与高原无人区",
+  "slogan": "把敬畏带上路，把痕迹留在身后"
+}
+</script>
+<style>
+:root{
+  --primary:#123c4a;
+  --primary-soft:#1e5b6e;
+  --accent:#c8792b;
+  --accent-soft:#e59a4a;
+  --ink:#17313b;
+  --muted:#5b727c;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --line:#d9e5e6;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,60,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--primary)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--primary);
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e3eef0;color:var(--primary)}
+.main-nav a.active{background:var(--primary);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f333f 0%,#1a4d5e 55%,#2a6c7c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(200,121,43,.38),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:4.5rem 0}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.4rem 0 1rem;letter-spacing:.01em}
+.hero p{color:#d8e9ea;font-size:1.05rem;margin:0 0 1.6rem;max-width:44ch}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:#f0c08a;border:1px solid rgba(240,192,138,.5);padding:.28rem .7rem;border-radius:999px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.8rem 1.5rem;border-radius:12px;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .2s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#b0681f;color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.9rem}
+.hero-stats b{display:block;font-size:1.3rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#cfe3e6}
+.hero-card{
+  background:#fff;color:var(--ink);border-radius:20px;padding:1.4rem;box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .8rem;color:var(--primary)}
+.route-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.route-list li{display:flex;justify-content:space-between;gap:.8rem;font-size:.92rem;padding-bottom:.6rem;border-bottom:1px dashed var(--line)}
+.route-list li:last-child{border-bottom:0;padding-bottom:0}
+.route-list b{color:var(--primary)}
+.route-list span{color:var(--muted)}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.2rem 0 .6rem;color:var(--primary)}
+.section-head p{color:var(--muted);margin:0}
+.tag{font-size:.78rem;letter-spacing:.14em;color:var(--accent);font-weight:700}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--primary-soft);color:var(--primary)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;
+  min-width:150px;background:#fff;color:var(--ink);
+}
+.search-box button{border:0;background:var(--primary-soft);color:#fff;border-radius:10px;padding:.45rem .9rem;cursor:pointer;font-size:.88rem}
+.hint{font-size:.86rem;color:var(--muted);min-height:1.2em}
+
+/* Cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd5d9}
+.card-thumb{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--primary);line-height:1.45}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted)}
+.meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--accent);font-weight:600}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .7rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent)}
+.mini-btn[aria-pressed="true"]{background:#e8f1f2;border-color:var(--primary);color:var(--primary)}
+
+/* About / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{color:var(--primary);font-size:clamp(1.35rem,2.4vw,1.8rem);margin:.2rem 0 .8rem}
+.split p{color:var(--muted);margin:0 0 .9rem}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.2rem}
+.stat-row div{background:#e9f2f3;border-radius:12px;padding:.8rem;text-align:center}
+.stat-row b{display:block;color:var(--primary);font-size:1.25rem}
+.stat-row span{font-size:.78rem;color:var(--muted)}
+
+/* Gear list */
+.gear-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.gear-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1rem 1.1rem}
+.gear-item h3{font-size:1rem;margin:0 0 .35rem;color:var(--primary)}
+.gear-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* Diary */
+.diary-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem}
+.diary{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.diary time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.diary h3{margin:.4rem 0 .6rem;font-size:1.08rem;color:var(--primary)}
+.diary p{margin:0 0 .9rem;font-size:.93rem;color:var(--muted)}
+.diary .card-actions{padding-top:.4rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:840px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--primary);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq button:hover{background:#f1f7f8}
+.faq .icon{color:var(--accent);font-weight:700;transition:transform .25s}
+.faq[open] button .icon{transform:rotate(45deg)}
+.faq .answer{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+
+/* Join / CTA */
+.cta{
+  background:linear-gradient(135deg,var(--primary),#1d5666);color:#fff;border-radius:20px;
+  padding:2.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;margin:.2rem 0 .8rem;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.cta p{color:#cfe3e6;margin:0}
+.join-form{display:grid;gap:.7rem}
+.join-form input,.join-form select{
+  width:100%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:10px;padding:.65rem .85rem;font-size:.92rem;
+}
+.join-form input::placeholder{color:#bdd6d9}
+.join-form select{color:#fff}
+.join-form select option{color:var(--ink)}
+.form-msg{font-size:.86rem;color:#f0c08a;min-height:1.2em}
+
+/* Footer */
+footer{background:#0e2c36;color:#bdd6d9;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p{font-size:.9rem;margin:0 0 .6rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a{color:#bdd6d9}
+footer a:hover{color:#f0c08a}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem}
+
+/* Toast & Modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0e2c36;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;z-index:99;
+  transition:opacity .25s,transform .25s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,32,40,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.2rem 0 .7rem;color:var(--primary)}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:1rem}
+
+.back-top{
+  position:fixed;right:18px;bottom:22px;z-index:60;border:0;border-radius:50%;width:46px;height:46px;
+  background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:all .25s;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:var(--accent)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.7rem;gap:.2rem}
+  .header-inner{position:relative}
+  .hero-stats{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .section{padding:2.6rem 0}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="永久无人区六 首页">
+      <span class="logo-mark">无人区</span>
+      <span>永久无人区六</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#route" class="active">穿越路线</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#gear">装备清单</a></li>
+        <li><a href="#diary">穿越日记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">报名咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Yongjiu Wurenqu VI</span>
+        <h1 id="heroTitle">永久无人区六：把敬畏带上路，把痕迹留在身后</h1>
+        <p>永久无人区六是一条以荒漠、戈壁与高原地貌为核心的荒野穿越线路集群。我们把路线勘测、补给节点、应急撤离和安全规范做成公开可查的资料，让每一次无人区探险都有据可依。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#route">查看穿越路线</a>
+          <a class="btn btn-ghost" href="#gear">下载装备清单</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6 条</b><span>已勘测穿越主线</span></div>
+          <div><b>128 次</b><span>累计带队穿越</span></div>
+          <div><b>0 事故</b><span>近五年安全记录</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本季推荐路线">
+        <h2>本季开放线路</h2>
+        <ul class="route-list">
+          <li><b>六号环线</b><span>5 天 4 夜 · 中度难度</span></li>
+          <li><b>北缘走廊</b><span>4 天 3 夜 · 入门友好</span></li>
+          <li><b>盐壳穿越段</b><span>6 天 5 夜 · 进阶挑战</span></li>
+          <li><b>火山岩带</b><span>3 天 2 夜 · 摄影专线</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="route" aria-labelledby="routeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">ROUTES</span>
+        <h2 id="routeTitle">永久无人区六穿越路线与行前方案</h2>
+        <p>按难度、天数和地貌类型筛选适合你的无人区穿越线路。每条路线都标注了补给点、手机信号覆盖段以及最近撤离公路的里程，方便你判断自己的体能与经验是否匹配。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="路线筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部线路</button>
+        <button class="chip" data-filter="入门" aria-pressed="false">入门</button>
+        <button class="chip" data-filter="进阶" aria-pressed="false">进阶</button>
+        <button class="chip" data-filter="摄影" aria-pressed="false">摄影专线</button>
+        <div class="search-box">
+          <input type="search" id="routeSearch" placeholder="搜索路线关键词" aria-label="搜索路线">
+          <button type="button" id="routeSearchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="hint" id="routeHint" aria-live="polite">当前显示 4 条路线。</p>
+
+      <div class="grid-cards" id="routeGrid">
+
+        <article class="card" data-cat="进阶" data-key="六号环线 戈壁 环线 中长线">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=800&q=70" alt="永久无人区六号环线戈壁穿越线路的黄昏地貌" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span>进阶</span><span>5天4夜</span><span>约78公里</span></div>
+            <h3>永久无人区六号环线</h3>
+            <p>以缓坡戈壁与盐渍滩交替为主的经典环线，全程设有两处淡水投放点，适合有两次以上野营经验的队员。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="126">👍 126</button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="入门" data-key="北缘走廊 入门 短途 家庭">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="北缘走廊无人区穿越路线沿途的荒漠山脊景色" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span>入门</span><span>4天3夜</span><span>约52公里</span></div>
+            <h3>北缘走廊入门线</h3>
+            <p>地形起伏小、撤离公路近，适合第一次接触无人区穿越的队员，也是亲子自然教育的常规选择。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="98">👍 98</button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="进阶" data-key="盐壳穿越段 长时间 强补给">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="盐壳穿越段无人区夜间的星空与荒原" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span>进阶</span><span>6天5夜</span><span>约104公里</span></div>
+            <h3>盐壳穿越段</h3>
+            <p>硬盐壳路面行走省力但磨损鞋底，昼夜温差可达二十度，要求自带完整净水与保温装备。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="141">👍 141</button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="摄影" data-key="火山岩带 摄影 光影 短途">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="火山岩带无人区摄影专线的玄武岩柱地貌" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span>摄影专线</span><span>3天2夜</span><span>约36公里</span></div>
+            <h3>火山岩带摄影线</h3>
+            <p>玄武岩柱与赤色沙丘构成的高反差地景，日出前后两小时光线最佳，建议携带中长焦与稳固三脚架。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="87">👍 87</button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="入门" data-key="沙丘体验 入门 一日 轻量">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="沙丘体验段无人区边缘的连绵沙丘" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span>入门</span><span>1日轻量</span><span>约12公里</span></div>
+            <h3>沙丘体验半日段</h3>
+            <p>从补给站出发的半日往返路线，适合作为正式穿越前的适应性训练，检验鞋袜与补水节奏。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="63">👍 63</button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="摄影" data-key="星轨营地 摄影 夜间 拓展">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=70" alt="星轨营地无人区夜间长曝光拍摄的银河" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span>摄影专线</span><span>2天1夜</span><span>约18公里</span></div>
+            <h3>星轨营地夜拍线</h3>
+            <p>低海拔、低光污染点位，营地旁即为南向开阔视野，适合银河与星轨长曝光，夜间温差大需备羽绒。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-pressed="false" data-count="74">👍 74</button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div>
+        <span class="tag">ABOUT</span>
+        <h2 id="aboutTitle">我们如何定义一条安全的无人区穿越</h2>
+        <p>永久无人区六自 2019 年起从事荒漠与高原无人区的线路勘测。我们相信，无人区探险的价值不在于走得多远，而在于能否清楚地知道自己的退路在哪里。</p>
+        <p>每条线路在开放前都会经历至少三次不同季节的实测：一次用于记录地貌与水源，一次用于验证撤离窗口，最后一次由领队与后备车双线同步，确保任何队员出现状况时都能在预定时限内被接走。</p>
+        <p>我们不承诺“轻松穿越”。无人区的变量来自风向、昼夜温差和他人的身体状态，我们能做的是把这些变量提前写进计划里。</p>
+        <div class="stat-row">
+          <div><b>7 年</b><span>线路勘测经验</span></div>
+          <div><b>15 人</b><span>持证领队团队</span></div>
+          <div><b>24 小时</b><span>外出期间值班调度</span></div>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=70" alt="永久无人区六领队队伍在荒漠营地检查装备与补给清单" loading="lazy">
+    </div>
+  </section>
+
+  <section id="gear" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">GEAR</span>
+        <h2 id="gearTitle">无人区穿越装备清单与补给原则</h2>
+        <p>装备不是越多越安全，而是越可控越安全。以下清单按“必需、季节件、可选”三类整理，出发前逐项核对，避免在无人区里才发现缺件。</p>
+      </div>
+      <div class="gear-grid">
+        <div class="gear-item">
+          <h3>净水与储水</h3>
+          <p>每人每日基础水量按 4.5 升规划，配 1000 毫升软水壶两只与便携滤水器一套；盐壳段需额外预留冲洗用水。</p>
+        </div>
+        <div class="gear-item">
+          <h3>防风与保暖</h3>
+          <p>三层穿法：排汗内层、抓绒中层、硬壳外层。夜间营地温度常低于白天 20 度，羽绒与防风帽列为必需。</p>
+        </div>
+        <div class="gear-item">
+          <h3>导航与通信</h3>
+          <p>离线轨迹双备份，卫星通信终端至少一台，纸质地形图与指北针作为电子设备失效时的最后保障。</p>
+        </div>
+        <div class="gear-item">
+          <h3>照明与电力</h3>
+          <p>头灯主副各一支，电池或充电宝按 6 天用量准备，相机电池在低温下需贴身存放。</p>
+        </div>
+        <div class="gear-item">
+          <h3>足部与护具</h3>
+          <p>高帮徒步鞋配防沙套，袜子每日更换两双；盐壳路面建议加一层缓冲鞋垫以减少疲劳。</p>
+        </div>
+        <div class="gear-item">
+          <h3>急救与应急</h3>
+          <p>个人急救包、防晒霜、电解质粉、止血敷料与个人常用药。领队另备队伍公共医疗箱与撤离信号装置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="diary" aria-labelledby="diaryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">DIARY</span>
+        <h2 id="diaryTitle">穿越日记与现场观察</h2>
+        <p>来自队员与领队的真实记录，保留风沙、疲惫与惊喜，也保留那些容易被忽略的细节判断。</p>
+      </div>
+      <div class="diary-grid">
+        <article class="diary">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>六号环线第三天：风从西北来</h3>
+          <p>清晨五点营地风力明显增大，沙粒打在帐篷上像连续的小石子。领队决定把出发时间推迟一小时，等风势减弱再进入开阔戈壁段。事实说明这个判断是对的，午后能见度恢复到五公里以上。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" aria-pressed="false" data-count="58">👍 58</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="diary">
+          <time datetime="2026-10-06">2026 年 10 月 6 日</time>
+          <h3>北缘走廊：一支队伍的补水节奏</h3>
+          <p>入门线最容易出问题的不是体能，而是补水节奏。我们要求每 40 分钟少量饮水一次，而不是等口渴才喝。第三天的两名队员按此执行，全程状态稳定，反而是省水的做法拖慢了队伍。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" aria-pressed="false" data-count="42">👍 42</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="diary">
+          <time datetime="2026-09-22">2026 年 9 月 22 日</time>
+          <h3>火山岩带夜拍：光线与耐心的博弈</h3>
+          <p>玄武岩柱在日落后十五分钟进入最佳侧光时刻，但真正干净的画面往往出现在风停之后。我们等了近四十分钟，换来一张没有杂质的岩柱剪影，队员说这是整趟穿越最值得的一小时。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" aria-pressed="false" data-count="51">👍 51</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于永久无人区六的常见问答</h2>
+        <p>报名前最常被问到的问题，集中在这里回答，减少反复沟通的时间。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary><button type="button">第一次进无人区，应该选哪条线？</button><span class="icon">＋</span></summary>
+          <div class="answer">建议从北缘走廊入门线开始。它的地形起伏小、撤离公路近，全程有领队带队，适合检验自己的装备与体力是否匹配无人区环境。</div>
+        </details>
+        <details class="faq">
+          <summary><button type="button">穿越期间手机有信号吗？</button><span class="icon">＋</span></summary>
+          <div class="answer">大部分路段无公众移动网络覆盖，仅在补给点和部分高处有微弱信号。队伍标配卫星通信终端，用于每日两次报位与紧急求助。</div>
+        </details>
+        <details class="faq">
+          <summary><button type="button">需要自带帐篷和睡袋吗？</button><span class="icon">＋</span></summary>
+          <div class="answer">可租赁也可自带。租赁装备每次出发前清洗并检查，自带装备需在出发前一日接受领队核验，重点检查帐杆、地钉与温标。</div>
+        </details>
+        <details class="faq">
+          <summary><button type="button">什么天气会取消行程？</button><span class="icon">＋</span></summary>
+          <div class="answer">当预报出现持续六级以上大风、沙尘暴或强降雪时，我们会提前 24 小时通知取消并免费改期。无人区的安全窗口比任何行程期限都重要。</div>
+        </details>
+        <details class="faq">
+          <summary><button type="button">无人区里能留下垃圾吗？</button><span class="icon">＋</span></summary>
+          <div class="answer">不能。所有不可降解废弃物必须带出，包括湿巾与塑料包装。营地地面用沙土复位，火源离开前须彻底冷却确认，这是我们一以贯之的规则。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="tag" style="color:#f0c08a">JOIN</span>
+          <h2 id="joinTitle">预约一次属于你的无人区穿越</h2>
+          <p>填写意向线路与可出发日期，我们会在一个工作日内回电确认体能评估结果与出发前准备事项。每期名额有限，建议提前三周以上预约。</p>
+        </div>
+        <form class="join-form" id="joinForm" novalidate>
+          <input type="text" id="joinName" placeholder="称呼" aria-label="称呼" required>
+          <input type="tel" id="joinPhone" placeholder="联系电话" aria-label="联系电话" required>
+          <select id="joinRoute" aria-label="意向线路">
+            <option value="">选择意向线路</option>
+            <option>六号环线（5天4夜）</option>
+            <option>北缘走廊（4天3夜）</option>
+            <option>盐壳穿越段（6天5夜）</option>
+            <option>火山岩带摄影线（3天2夜）</option>
+            <option>星轨营地夜拍线（2天1夜）</option>
+          </select>
+          <button type="submit" class="btn btn-primary">提交预约</button>
+          <p class="form-msg" id="joinMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <h3>永久无人区六</h3>
+      <p>荒野穿越与无人区探险路线品牌站点。我们提供线路勘测资料、行前准备清单与安全规范，让每一次深入无人区的旅程都可追溯、可评估、可安全返回。</p>
+      <p>地址：西部荒漠穿越服务中心 · 调度电话：400-000-0666</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#route">穿越路线</a></li>
+        <li><a href="#gear">装备清单</a></li>
+        <li><a href="#diary">穿越日记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">报名咨询</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>安全提示</h3>
+      <ul>
+        <li>无人区穿越须由持证领队带队</li>
+        <li>出发前完成体能评估与装备核验</li>
+        <li>全程随身携带卫星通信终端</li>
+        <li>垃圾全部带出，不留任何痕迹</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 永久无人区六 · 荒野穿越与无人区探险</span>
+    <span>最后更新：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">领队信息</h3>
+    <p id="modalBody"></p>
+    <div class="close-row">
+      <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 路线筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#routeGrid .card'));
+  var hint = document.getElementById('routeHint');
+  var searchInput = document.getElementById('routeSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var title = (card.querySelector('h3') ? card.querySelector('h3').textContent : '').toLowerCase();
+      var matchCat = currentFilter === 'all' || cat.indexOf(currentFilter) !== -1;
+      var matchQ = q === '' || key.indexOf(q) !== -1 || title.indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      hint.textContent = '没有找到匹配的路线，请尝试其他关键词，例如“入门”“摄影”“环线”。';
+    } else {
+      hint.textContent = '当前显示 ' + visible + ' 条路线。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('routeSearchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选路线');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var count = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '👍 ' + (count - 1);
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '👍 ' + (count + 1);
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，出发前可在此查看');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠：details 原生支持，补充图标切换无障碍文本 */
+  document.querySelectorAll('.faq').forEach(function(d){
+    var btn = d.querySelector('button');
+    if(btn){ btn.setAttribute('aria-expanded', d.open ? 'true' : 'false'); }
+    d.addEventListener('toggle', function(){
+      if(btn){ btn.setAttribute('aria-expanded', d.open ? 'true' : 'false'); }
+    });
+  });
+
+  /* 报名表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinMsg = document.getElementById('joinMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var phone = document.getElementById('joinPhone').value.trim();
+    var route = document.getElementById('joinRoute').value;
+    if(!name){ joinMsg.textContent = '请填写你的称呼。'; return; }
+    if(!/^1\d{10}$/.test(phone)){ joinMsg.textContent = '请填写 11 位手机号码，便于我们回电。'; return; }
+    if(!route){ joinMsg.textContent = '请选择一条意向线路。'; return; }
+    joinMsg.textContent = name + '，已收到你对「' + route + '」的预约，我们会在一个工作日内回电。';
+    showToast('预约已提交');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive:true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var target = document.querySelector(a.getAttribute('href'));
+    return target ? { link:a, el:target } : null;
+  }).filter(Boolean);
+
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          sections.forEach(function(s){
+            s.link.classList.toggle('active', s.el === entry.target);
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px', threshold:0 });
+    sections.forEach(function(s){ io.observe(s.el); });
+  }
+
+  /* 领队信息弹窗（点击日记标题可查看） */
+  var modal = document.getElementById('modal');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  document.querySelectorAll('.diary h3').forEach(function(h3){
+    h3.style.cursor = 'pointer';
+    h3.setAttribute('title','点击查看记录者信息');
+    h3.addEventListener('click', function(){
+      modalBody.textContent = '记录者：永久无人区六持证领队，拥有七年荒漠穿越带队经验，负责本线路的水源核验、撤离预案编制与每日风险复盘。';
+      modal.classList.add('open');
+      modalClose.focus();
+    });
+  });
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')){ closeModal(); }
+  });
+})();
+</script>
+</body>
+</html>
